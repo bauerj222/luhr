@@ -1,0 +1,16 @@
+{
+  "name": "Luhr Fensterbau GbR",
+  "short_name": "Luhr Fensterbau",
+  "description": "Fenster, Haustüren & Sonnenschutz seit 1966 — Familienbetrieb in Ditzingen-Schöckingen",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2B6CB0",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}

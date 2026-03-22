@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Luhr Fensterbau — Light Mode, Warm */
+  /* Brand: #2B6CB0 (Stahlblau) */
+  /* Background: #F7F5F0 (warmes Off-White) */
+
+  --color-background: #F7F5F0;
+  --color-foreground: #1a1a1a;
+
+  --color-card: #FFFFFF;
+  --color-card-foreground: #1a1a1a;
+
+  --color-primary: #2B6CB0;
+  --color-primary-foreground: #FFFFFF;
+
+  --color-muted: #EDE9E0;
+  --color-muted-foreground: #5a5a5a;
+
+  --color-border: #D6D0C4;
+
+  /* Shades from brand #2B6CB0 */
+  --color-primary-50: #EBF2FA;
+  --color-primary-100: #D1E3F4;
+  --color-primary-200: #A3C7E9;
+  --color-primary-300: #75ABDE;
+  --color-primary-400: #478FD3;
+  --color-primary-500: #2B6CB0;
+  --color-primary-600: #235A93;
+  --color-primary-700: #1B4876;
+  --color-primary-800: #133659;
+  --color-primary-900: #0C243C;
+  --color-primary-950: #06121E;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-muted-foreground);
+}
